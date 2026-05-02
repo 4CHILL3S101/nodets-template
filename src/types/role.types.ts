@@ -1,0 +1,1 @@
+export type Role = "admin" | "user" | "super-admin";
